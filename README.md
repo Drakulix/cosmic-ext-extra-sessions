@@ -38,6 +38,4 @@ For specific instructions for each environment look into their specific folder:
 
 ## Requirements
 
-- You need a `cosmic-session` binary build with this [patch](https://github.com/pop-os/cosmic-session/pull/75)
-- You will want a very recent nightly build of cosmic-panel, that fixes crashes on other compositors.
 - cosmic + your compositor of choice installed
